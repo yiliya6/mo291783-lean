@@ -1,0 +1,3 @@
+'MO291783.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean: 4.23.0
+Mathlib: 37df177aaa770670452312393d4e84aaad56e7b6

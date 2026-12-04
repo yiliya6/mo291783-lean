@@ -1,0 +1,31 @@
+MO 291783: A counterexample to “Limiting halves of a connected space”
+Sources: https://mathoverflow.net/questions/291783
+         https://lefttosolve.com/p/mo-291783
+
+Let C be the parametrized plane curve (1/t, cos(2πt)) for t > 0,
+let D = {(0,y) : y ≥ 1}, and let X = C ∪ D with the Euclidean
+subspace metric. C is connected as a continuous image of (0,∞).
+The points of C at positive integer t converge to (0,1), so adjoining
+(0,1) leaves C connected. D is connected and meets C ∪ {(0,1)}
+there, proving that X is connected.
+
+Let U = {(x,y) ∈ X : y < 0 or y > 2}, which is open in X.
+Its closure in X is contained in {y ≤ 0} ∪ {y ≥ 2}, because the
+latter set is closed in X. The space from the question is
+Y = ({0} × closure(U)) ∪ ⋃_{n≥1} ({1/n} × (X∖U)).
+The function on Y given by
+    F(s,x,y) = (1+s/2)x − s − max(y−1,0)
+is continuous and nowhere zero:
+
+• On C one has y ≤ 1. At height 0, F = x > 0.
+  At height 1/n, F = 0 would force x = 1/(n+1/2). Then t = n+1/2,
+  so y = −1. This is a point of U and is excluded from that layer.
+• On D, x = 0. At positive height F ≤ −s < 0. At height 0, a
+  point of D in the base must have y ≥ 2, by the closure inclusion
+  and y ≥ 1, so F = −(y−1) < 0.
+
+Thus A = {F > 0} is open in Y and its complement {F < 0} is open
+as well. Both (2,−1) (take t=1/2) and (0,3) belong to U.
+The base point (0,(2,−1)) lies in A, while (0,(0,3)) does not.
+Therefore the proposed implication fails.
+
